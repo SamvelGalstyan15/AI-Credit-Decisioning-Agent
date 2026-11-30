@@ -60,3 +60,5 @@ The agent invokes a tool: get_tariffs({'income': 400000, 'loan_amnt': 2400000})
 ## 🛠️ Tech Stack
 * **LLM & Tool Calling:** `Qwen/Qwen2.5-3B-Instruct`, Hugging Face `transformers`, `PyTorch`
 * **Machine Learning:** `scikit-learn`, `AdaBoost`, `pandas`, `joblib`
+* **API & Deployment:** `FastAPI`, `Pydantic`, `Uvicorn`, `Docker`
+
