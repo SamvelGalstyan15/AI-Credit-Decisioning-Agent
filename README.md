@@ -26,9 +26,16 @@ pip install -r requirements.txt
 ### 2. Download pre-trained model weights
 Download `best_model.joblib` from **https://drive.google.com/file/d/1yMqdS_siM78NBDKUowkoRHSoB4VAiz6V/view?usp=sharing** and place it in the root directory alongside `agent.py`.
 
-### 3. Run the agent
+### 3. Run via FastAPI (Local Server)
 ```bash
-python agent.py
+uvicorn main:app --host 0.0.0.0 --port 8000
+```
+Interactive Swagger API docs will be available at `http://localhost:8000/docs`.
+
+### 4. Or run via Docker
+```bash
+docker build -t ai-credit-agent .
+docker run -p 8000:8000 ai-credit-agent
 ```
 
 ---
